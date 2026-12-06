@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Ahmer Waseem
 
-<!--
-**ahmer678/ahmer678** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Flutter developer | Python bug fixer | SEO blog writer
 
-Here are some ideas to get you started:
+- Building **English Word Quest**, a daily vocabulary quiz app (Flutter), coming soon to Google Play
+- Website: https://dramatrend24.com — Drama Trend, History & Mystery stories, blogs and videos
+- Freelance services on Fiverr: https://www.fiverr.com/ahmerwaseem139
+  - Fix Python bugs and errors
+  - Write SEO blog posts and articles
+  - Type and retype scanned documents into MS Word
+- Skills: Flutter, Dart, Python, SEO Writing, MS Word, Data Entry
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+**English Word Quest** — daily vocabulary quiz with pictures, pronunciation and Urdu meanings.
+https://github.com/ahmer678/WordQuest-English-
